@@ -1,0 +1,4 @@
+#!/bin/zsh
+cd "${0:A:h}/../Resources/workshop" || exit 1
+export GONGYAN_DATA_DIR="$HOME/Library/Application Support/GongyanAI"
+exec ./node launcher.mjs

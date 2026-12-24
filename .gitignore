@@ -1,0 +1,26 @@
+node_modules
+dist
+.env*
+!.env.example
+.DS_Store
+
+data/
+
+web/
+bin/
+
+# Generated installers, local credentials and private workshop exports
+安装包/*
+!安装包/安装说明.txt
+*.p12
+*.pem
+*.key
+*.pass
+*.jks
+*.keystore
+*.mobileconfig
+*.log
+共研工作区-*.json
+*-八组完整档案.json
+*-发言.csv
+本组操作记录.json

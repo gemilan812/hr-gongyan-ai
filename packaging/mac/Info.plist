@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>共研 AI</string>
+<key>CFBundleIdentifier</key><string>cn.gongyan.workshop.mac</string>
+<key>CFBundleExecutable</key><string>Workshop</string>
+<key>CFBundleShortVersionString</key><string>1.1.0</string>
+<key>CFBundleVersion</key><string>110</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>13.5</string>
+<key>NSLocalNetworkUsageDescription</key><string>供同一内网的研讨小组访问会场电脑。</string>
+</dict></plist>
