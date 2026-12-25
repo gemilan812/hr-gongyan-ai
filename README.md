@@ -6,6 +6,10 @@
 
 ![共研 AI 研讨工作台](资料/插图/chat.png)
 
+## Windows 安装修复
+
+Windows 10/11 x64 请下载发布页的 `GongyanAI-v1.1.1-Windows-x64.exe`，关闭旧程序后覆盖安装。已安装 v1.1 的电脑可解压 `GongyanAI-v1.1-Windows-Launch-Repair.zip`，双击 `Repair-Start.cmd`。应用内仍显示 v1.1。
+
 ## 第一次开会
 
 1. 从发布页下载安装包，打开应用后填写本机操作人。Mac 请选 Apple 芯片版，Windows 10/11 请选 x64 版，Android 10 及以上请选 APK。iPhone 可用 Safari 扫码入会，原生工程需要自行签名。

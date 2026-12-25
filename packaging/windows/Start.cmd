@@ -1,7 +1,9 @@
 @echo off
-chcp 65001 >nul
-cd /d "%~dp0"
-title Gongyan AI v1.1
-echo 共研 AI 正在启动，请保留此窗口。结束时按 Ctrl+C。
-node.exe launcher.mjs
-if errorlevel 1 pause
+setlocal DisableDelayedExpansion
+title Gongyan AI
+echo Starting Gongyan AI. Keep this window open while using the app.
+"%~dp0node.exe" "%~dp0launcher.mjs"
+if not errorlevel 1 exit /b 0
+echo Gongyan AI could not start. See the error above.
+pause
+exit /b 1
